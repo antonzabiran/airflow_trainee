@@ -1,0 +1,10 @@
+logs/
+mongo-data/
+__pycache__/
+*.pyc
+*.pyo
+
+.idea/
+.vscode/
+
+data/processed_data.csv
